@@ -12,7 +12,8 @@
        x-cloak>
 
     {{-- Logo --}}
-    <div class="flex h-20 items-center justify-between px-6 border-b border-slate-100 shrink-0">
+    <div class="flex h-20 items-center justify-between border-b border-slate-100 shrink-0 px-6"
+         :class="$store.sidebar.open || $store.sidebar.mobileOpen ? 'lg:px-6' : 'lg:px-5'">
         <a href="{{ route('dashboard') }}" class="flex items-center gap-3 overflow-hidden">
             <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary-600 shadow-lg shadow-primary-600/20">
                 <svg class="w-5 h-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
